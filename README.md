@@ -29,3 +29,11 @@ Python y Pandas para el análisis.
 Matplotlib para gráficos.
 
 Google Colab para organizar y ejecutar el proyecto.
+
+**Uso**
+
+Descargar el repositorio.
+
+Abrir el notebook en Google Colab o Jupyter Notebook.
+
+Ejecutar las celdas para ver los análisis, gráficos y resultados.
